@@ -1,0 +1,47 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Java / Maven build files
+**/target/
+*.class
+*.log
+*.jar
+*.war
+
+# Keep Maven wrapper dependencies
+!**/.mvn/wrapper/maven-wrapper.jar
+
+# Node / Expo
+**/node_modules/
+**/.expo/
+**/dist/
+**/web-build/
+**/.metro-health-check*
+
+# Local databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.bak
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+coverage/
+
+# Legacy web prototype (not part of the final Expo app)
+frontend/
+
+# Local README backup
+README.md.backup
